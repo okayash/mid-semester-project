@@ -1,0 +1,23 @@
+[
+  {
+    "name": "WASP-39b",
+    "mass_jupiter": 0.28,
+    "radius_jupiter": 1.27,
+    "temperature_k": 1120,
+    "star": "WASP-39"
+  },
+  {
+    "name": "HD 209458b",
+    "mass_jupiter": 0.69,
+    "radius_jupiter": 1.38,
+    "temperature_k": 1450,
+    "star": "HD 209458"
+  },
+  {
+    "name": "Kepler-22b",
+    "mass_jupiter": 0.11,
+    "radius_jupiter": 0.22,
+    "temperature_k": 295,
+    "star": "Kepler-22"
+  }
+]
